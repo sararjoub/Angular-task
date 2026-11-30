@@ -1,0 +1,61 @@
+<section class="categories-section">
+
+  <div class="page-heading">
+    <span>SHOP BY CATEGORY</span>
+    <h1>Explore Our Categories</h1>
+    <p>Find the products that match your needs.</p>
+  </div>
+
+  @if (isLoading) {
+
+    <div class="loading-container">
+      <div class="spinner"></div>
+      <p>Loading categories...</p>
+    </div>
+
+  } @else {
+
+    <div class="categories-grid">
+
+      @for (category of categories; track category) {
+
+        <div class="category-card">
+
+          <div class="category-icon">
+
+            @switch (category) {
+              @case ('Electronics') {
+                💻
+              }
+              @case ('Accessories') {
+                🎧
+              }
+              @default {
+                📦
+              }
+            }
+
+          </div>
+
+          <h2>{{ category }}</h2>
+
+          <p>
+            Discover our collection of
+            {{ category | lowercase }}.
+          </p>
+
+          <a routerLink="/products" class="category-btn">
+            Explore Products →
+          </a>
+
+        </div>
+
+      } @empty {
+        <p>No categories available.</p>
+      }
+
+    </div>
+
+  }
+
+</section>

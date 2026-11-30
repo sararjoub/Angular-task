@@ -1,0 +1,162 @@
+.details-section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 45px 5%;
+}
+
+.back-btn {
+  background: #7952b3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 22px;
+  font-size: 15px;
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #604095;
+  transform: translateX(-3px);
+}
+
+.details-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #eee5fa;
+  box-shadow: 0 8px 30px rgba(121, 82, 179, 0.1);
+}
+
+.product-image {
+  position: relative;
+  background: #f0e8fa;
+  min-height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.product-image img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+}
+
+.discount {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #7952b3;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+.product-info {
+  padding: 40px;
+}
+
+.category {
+  color: #7952b3;
+  background: #f0e8fa;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.product-info h1 {
+  color: #4b3278;
+  font-size: 36px;
+  margin: 20px 0 10px;
+}
+
+.description {
+  color: #777;
+  line-height: 1.7;
+}
+
+.price-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.price {
+  font-size: 30px;
+  font-weight: bold;
+  color: #7952b3;
+}
+
+.old-price {
+  color: #999;
+  text-decoration: line-through;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px 0;
+  border-bottom: 1px solid #eee5fa;
+  color: #555;
+}
+
+.available {
+  color: #27966a;
+  font-weight: 600;
+}
+
+.unavailable {
+  color: #dc5555;
+  font-weight: 600;
+}
+
+/* Product Not Found */
+
+.not-found {
+  text-align: center;
+  background: white;
+  border-radius: 20px;
+  padding: 60px 25px;
+  box-shadow: 0 8px 25px rgba(121, 82, 179, 0.1);
+}
+
+.error-icon {
+  font-size: 80px;
+}
+
+.not-found h1 {
+  color: #4b3278;
+}
+
+.not-found p {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .details-card {
+    grid-template-columns: 1fr;
+  }
+
+  .product-image {
+    min-height: 250px;
+    padding: 25px;
+  }
+
+  .product-info {
+    padding: 25px;
+  }
+
+  .product-info h1 {
+    font-size: 28px;
+  }
+}

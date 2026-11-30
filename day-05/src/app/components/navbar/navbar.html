@@ -1,0 +1,32 @@
+<nav class="navbar">
+  <a class="logo" routerLink="/home">
+    ⚡ ElectroShop
+  </a>
+
+  <div class="nav-links">
+    <a routerLink="/home"
+       [class.active]="homeLink.isActive || rootLink.isActive"
+       routerLinkActive="active"
+       #homeLink="routerLinkActive"
+       [routerLinkActiveOptions]="{ exact: true }">
+      Home
+    </a>
+
+    <a routerLink="/products"
+       routerLinkActive="active">
+      Products
+    </a>
+
+    <a routerLink="/categories"
+       routerLinkActive="active">
+      Categories
+    </a>
+  </div>
+
+  <a routerLink="/"
+     routerLinkActive="active"
+     #rootLink="routerLinkActive"
+     [routerLinkActiveOptions]="{ exact: true }"
+     hidden>
+  </a>
+</nav>
