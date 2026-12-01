@@ -8,10 +8,12 @@ import { Products } from './components/products/products';
 import { Categories } from './components/categories/categories';
 import { ProductDetails } from './components/product-details/product-details';
 import { NotFound } from './components/not-found/not-found';
+import { AddProduct } from './components/add-product/add-product';
+import { FormsModule } from '@angular/forms';
 
 @NgModule({
-  declarations: [App, Navbar, Home, Products, Categories, ProductDetails, NotFound],
-  imports: [BrowserModule, AppRoutingModule],
+  declarations: [App, Navbar, Home, Products, Categories, ProductDetails, NotFound, AddProduct],
+ imports: [BrowserModule, AppRoutingModule, FormsModule],
   providers: [provideBrowserGlobalErrorListeners()],
   bootstrap: [App],
 })

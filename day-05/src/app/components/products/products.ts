@@ -1,4 +1,5 @@
-import { Component, OnInit } from '@angular/core';
+
+import { Component, OnInit, inject } from '@angular/core';
 import { Router } from '@angular/router';
 import { Product } from '../../models/product';
 import { ProductService } from '../../services/product';
@@ -13,15 +14,14 @@ export class Products implements OnInit {
 
   products: Product[] = [];
 
-  constructor(
-    private productService: ProductService,
-    private router: Router
-  ) {}
+  private productService = inject(ProductService);
+  private router = inject(Router);
 
-  ngOnInit(): void {
-    this.products = this.productService.getProducts();
-  }
-
+ ngOnInit(): void {
+  this.productService.getProductsObservable().subscribe(data => {
+    this.products = data;
+  });
+}
   getFinalPrice(product: Product): number {
     return product.price -
       (product.price * product.discount / 100);
@@ -30,4 +30,13 @@ export class Products implements OnInit {
   goToProductDetails(id: number): void {
     this.router.navigate(['/products', id]);
   }
+
+  deleteProduct(id: number): void {
+  this.productService.deleteProduct(id);
+
+  this.productService.getProductsObservable().subscribe(data => {
+    this.products = data;
+  });
+}
+
 }

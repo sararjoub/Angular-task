@@ -1,3 +1,4 @@
+
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
 
@@ -6,6 +7,7 @@ import { Products } from './components/products/products';
 import { Categories } from './components/categories/categories';
 import { ProductDetails } from './components/product-details/product-details';
 import { NotFound } from './components/not-found/not-found';
+import { AddProduct } from './components/add-product/add-product';
 
 const routes: Routes = [
   { path: '', component: Home, pathMatch: 'full' },
@@ -13,6 +15,7 @@ const routes: Routes = [
   { path: 'products', component: Products },
   { path: 'categories', component: Categories },
   { path: 'products/:id', component: ProductDetails },
+  { path: 'add-product', component: AddProduct },
   { path: '**', component: NotFound }
 ];
 

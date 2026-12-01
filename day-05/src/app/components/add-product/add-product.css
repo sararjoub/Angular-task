@@ -1,0 +1,146 @@
+
+.add-product-section {
+  padding: 50px 8%;
+  background: #f9f5ff;
+  min-height: 85vh;
+}
+
+.page-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.page-heading span {
+  color: #7952b3;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.page-heading h1 {
+  color: #4b3278;
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.page-heading p {
+  color: #777;
+}
+
+.product-form {
+  max-width: 650px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border: 1px solid #eee5fa;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(121, 82, 179, 0.08);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  color: #4b3278;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd0ee;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: #7952b3;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4b3278;
+  margin-bottom: 25px;
+}
+
+.checkbox-group input {
+  accent-color: #7952b3;
+  width: 18px;
+  height: 18px;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.submit-btn,
+.cancel-btn {
+  flex: 1;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn {
+  background: #7952b3;
+  color: white;
+  border: none;
+}
+
+.submit-btn:hover {
+  background: #604095;
+}
+
+.submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cancel-btn {
+  color: #7952b3;
+  border: 1px solid #7952b3;
+  text-decoration: none;
+}
+
+.cancel-btn:hover {
+  background: #f4edff;
+}
+
+@media (max-width: 768px) {
+  .add-product-section {
+    padding: 30px 5%;
+  }
+
+  .product-form {
+    padding: 20px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

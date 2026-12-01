@@ -1,9 +1,8 @@
+
 <nav class="navbar">
-  <a class="logo" routerLink="/home">
-    ⚡ ElectroShop
-  </a>
 
   <div class="nav-links">
+
     <a routerLink="/home"
        [class.active]="homeLink.isActive || rootLink.isActive"
        routerLinkActive="active"
@@ -21,6 +20,12 @@
        routerLinkActive="active">
       Categories
     </a>
+
+    <a routerLink="/add-product"
+       routerLinkActive="active">
+      Add Product
+    </a>
+
   </div>
 
   <a routerLink="/"
@@ -29,4 +34,5 @@
      [routerLinkActiveOptions]="{ exact: true }"
      hidden>
   </a>
+
 </nav>

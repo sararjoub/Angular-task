@@ -21,9 +21,7 @@
     </div>
   </div>
 
-  <div class="hero-icon">
-    ⚡
-  </div>
+
 </section>
 
 <section class="offers">
@@ -54,6 +52,60 @@
     </div>
 
   </div>
+</section>
+
+<section class="featured">
+
+  <h2>Featured Products</h2>
+
+  <p>Discover some of our featured products.</p>
+
+<section class="overview-section">
+
+  <h2>Shop Overview</h2>
+
+  <div class="overview-container">
+
+    <div class="overview-card">
+      <h3>{{ totalProducts }}</h3>
+      <p>Total Products</p>
+    </div>
+
+    <div class="overview-card">
+      <h3>{{ availableProducts }}</h3>
+      <p>Available Products</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+  <div class="featured-container">
+
+    @for (product of featuredProducts; track product.id) {
+
+      <div class="featured-card">
+
+        <img [src]="product.image"
+             [alt]="product.name">
+
+        <h3>{{ product.name }}</h3>
+
+        <p class="featured-price">
+          {{ product.price }} JD
+        </p>
+
+        <a [routerLink]="['/products', product.id]">
+          View Details →
+        </a>
+
+      </div>
+
+    }
+
+  </div>
+
 </section>
 
 <footer class="footer">
